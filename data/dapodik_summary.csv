@@ -1,0 +1,61 @@
+province,district,students,schools,teachers,literacy_rate,dropout_rate,gross_enrollment
+Jawa Barat,Jawa Barat Kab 1,43591,237,1081,97.4,0.0471,96.5
+Jawa Barat,Jawa Barat Kab 2,47813,172,1795,96.2,0.0305,87.8
+Jawa Barat,Jawa Barat Kab 3,49978,216,1206,93.7,0.0361,85.8
+Jawa Barat,Jawa Barat Kab 4,21942,115,767,92.0,0.0456,90.7
+Jawa Barat,Jawa Barat Kab 5,53698,244,1522,90.8,0.0374,98.3
+Jawa Barat,Jawa Barat Kab 6,56982,315,1682,92.2,0.0317,90.4
+Jawa Tengah,Jawa Tengah Kab 1,39264,199,1313,99.5,0.0379,96.9
+Jawa Tengah,Jawa Tengah Kab 2,9116,41,367,96.1,0.0281,96.5
+Jawa Tengah,Jawa Tengah Kab 3,9145,38,345,95.2,0.0461,96.0
+Jawa Tengah,Jawa Tengah Kab 4,28257,101,1062,95.1,0.0247,102.6
+Jawa Tengah,Jawa Tengah Kab 5,48088,185,2344,95.1,0.0166,90.9
+Jawa Tengah,Jawa Tengah Kab 6,54648,186,1973,92.7,0.0243,97.8
+Jawa Timur,Jawa Timur Kab 1,8345,29,346,93.3,0.0392,86.2
+Jawa Timur,Jawa Timur Kab 2,22310,76,1055,95.8,0.0299,91.2
+Jawa Timur,Jawa Timur Kab 3,40810,226,1936,93.0,0.0378,89.6
+Jawa Timur,Jawa Timur Kab 4,39195,171,1310,94.4,0.0324,87.7
+Jawa Timur,Jawa Timur Kab 5,44524,234,1621,97.5,0.0506,87.5
+Jawa Timur,Jawa Timur Kab 6,13892,45,538,96.4,0.0395,94.3
+Sumatera Utara,Sumatera Utara Kab 1,30515,100,1129,95.7,0.035,88.1
+Sumatera Utara,Sumatera Utara Kab 2,37220,130,1327,86.5,0.0274,92.8
+Sumatera Utara,Sumatera Utara Kab 3,16259,67,531,93.2,0.0209,92.6
+Sumatera Utara,Sumatera Utara Kab 4,15364,82,556,95.6,0.0316,97.2
+Sumatera Utara,Sumatera Utara Kab 5,7997,41,289,92.4,0.0414,91.9
+Sumatera Utara,Sumatera Utara Kab 6,8739,46,415,93.6,0.0281,93.9
+Sulawesi Selatan,Sulawesi Selatan Kab 1,33457,166,1036,91.5,0.0309,97.3
+Sulawesi Selatan,Sulawesi Selatan Kab 2,6796,28,234,86.7,0.0278,96.1
+Sulawesi Selatan,Sulawesi Selatan Kab 3,44356,168,1260,91.2,0.0385,76.2
+Sulawesi Selatan,Sulawesi Selatan Kab 4,10477,42,357,99.0,0.0313,92.7
+Sulawesi Selatan,Sulawesi Selatan Kab 5,50263,277,2054,95.1,0.0272,83.8
+Sulawesi Selatan,Sulawesi Selatan Kab 6,56215,299,2080,94.6,0.0482,91.0
+Nusa Tenggara Timur,Nusa Tenggara Timur Kab 1,22339,79,1030,90.1,0.013,87.7
+Nusa Tenggara Timur,Nusa Tenggara Timur Kab 2,16910,66,1019,96.9,0.0131,81.7
+Nusa Tenggara Timur,Nusa Tenggara Timur Kab 3,41463,135,2294,97.5,0.0188,81.1
+Nusa Tenggara Timur,Nusa Tenggara Timur Kab 4,29976,141,2017,91.5,0.0221,98.3
+Nusa Tenggara Timur,Nusa Tenggara Timur Kab 5,41064,161,2830,93.5,0.0099,89.0
+Nusa Tenggara Timur,Nusa Tenggara Timur Kab 6,6044,19,294,94.1,0.0179,101.9
+Kalimantan Barat,Kalimantan Barat Kab 1,56117,239,1691,94.3,0.0343,85.1
+Kalimantan Barat,Kalimantan Barat Kab 2,57274,209,2676,93.7,0.0252,85.0
+Kalimantan Barat,Kalimantan Barat Kab 3,26497,115,1013,94.3,0.0194,76.0
+Kalimantan Barat,Kalimantan Barat Kab 4,44483,214,1872,91.0,0.031,90.0
+Kalimantan Barat,Kalimantan Barat Kab 5,40360,144,1689,94.9,0.0212,99.5
+Kalimantan Barat,Kalimantan Barat Kab 6,53975,229,1923,96.1,0.0214,89.5
+Papua,Papua Kab 1,57304,210,4638,91.2,0.0386,96.3
+Papua,Papua Kab 2,54080,197,3127,92.7,0.0279,83.4
+Papua,Papua Kab 3,51196,269,2423,97.5,0.0236,96.6
+Papua,Papua Kab 4,10749,54,403,87.4,0.0224,92.5
+Papua,Papua Kab 5,18739,80,891,93.2,0.004,100.2
+Papua,Papua Kab 6,30842,167,1361,96.3,0.014,88.4
+Banten,Banten Kab 1,19503,74,604,88.8,0.0502,86.0
+Banten,Banten Kab 2,6584,23,174,91.3,0.0371,97.2
+Banten,Banten Kab 3,52396,191,1342,98.3,0.0294,83.9
+Banten,Banten Kab 4,22959,81,630,98.3,0.0381,89.6
+Banten,Banten Kab 5,56835,240,1511,96.4,0.0453,102.4
+Banten,Banten Kab 6,8246,32,264,91.4,0.0385,91.6
+Lampung,Lampung Kab 1,11261,46,456,93.8,0.0327,87.7
+Lampung,Lampung Kab 2,47803,186,2237,87.9,0.0234,86.7
+Lampung,Lampung Kab 3,26382,132,1162,90.5,0.026,95.2
+Lampung,Lampung Kab 4,19676,100,952,92.9,0.0416,94.8
+Lampung,Lampung Kab 5,48331,161,2141,97.2,0.0294,93.3
+Lampung,Lampung Kab 6,57883,247,1972,99.5,0.0227,82.2
